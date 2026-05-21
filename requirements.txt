@@ -1,0 +1,15 @@
+# ─── Core ──────────────────────────────────────────────
+streamlit>=1.39.0          # st.audio_input is built-in here
+python-dotenv>=1.0.1
+Pillow>=10.4.0
+pandas>=2.0.0
+requests>=2.32.3
+
+# ─── LLM (Brain + Talk-to-ARIA) — works with Azure / OpenAI / Groq ───
+openai>=1.54.4
+
+# ─── Azure SDKs for the four Azure-only senses (optional) ─────────────
+azure-ai-vision-imageanalysis>=1.0.0    # 👁️ Eyes
+azure-cognitiveservices-speech>=1.41.1  # 👂 Ears
+azure-ai-documentintelligence>=1.0.0    # 📖 Reading
+azure-ai-textanalytics>=5.3.0           # 💬 Language
